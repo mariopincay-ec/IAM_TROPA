@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viajes - Destinos Turísticos</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:#0b0f19;
+            color:white;
+        }
+
+        /* NAV */
+        header{
+            position:fixed;
+            width:100%;
+            top:0;
+            left:0;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 10%;
+            background:rgba(0,0,0,.6);
+            z-index:1000;
+        }
+
+        header .logo{
+            font-weight:800;
+            font-size:20px;
+        }
+
+        header nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:25px;
+            transition:.3s;
+        }
+
+        header nav a:hover{
+            color:#00d2c4;
+        }
+
+       #inicio{
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.55)
+    ),
+    url("https://i.pinimg.com/originals/82/eb/04/82eb04a0899acc9e80435a9c6f41ed84.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+        #inicio video{
+            position:absolute;
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+
+        .overlay{
+            position:absolute;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,.55);
+        }
+
+        .contenido-inicio{
+            position:relative;
+            z-index:2;
+            height:100%;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        .contenido-inicio h1{
+            font-size:55px;
+        }
+
+        .contenido-inicio p{
+            max-width:700px;
+            margin:20px 0;
+            color:#ddd;
+        }
+
+        .btn{
+            background:#00d2c4;
+            padding:15px 30px;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+            font-weight:600;
+        }
+
+        /* VIAJES */
+        #viajes{
+            padding:100px 10%;
+        }
+
+        #viajes h2{
+            text-align:center;
+            font-size:40px;
+            margin-bottom:50px;
+        }
+
+        .contenedor{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:320px;
+            background:#1b2234;
+            border-radius:10px;
+            overflow:hidden;
+            text-align:center;
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            margin:15px 0;
+        }
+
+        .card p{
+            padding:0 15px;
+            font-size:14px;
+            color:#ddd;
+        }
+
+        .precio{
+            color:#00d2c4;
+            margin:15px 0;
+            font-weight:600;
+        }
+
+        .card button{
+            margin-bottom:20px;
+            padding:12px 25px;
+            border:none;
+            background:#00d2c4;
+            color:white;
+            cursor:pointer;
+            border-radius:5px;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+        .btn-reservar{
+    display:inline-block;
+    margin-bottom:20px;
+    padding:12px 25px;
+    background:#00d2c4;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:600;
+}
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">🌎 Destinos Turísticos</div>
+    <nav>
+    <a href="practica-2.html">Inicio</a>
+    <a href="Viajes.html">Viajes</a>
+    <a href="Contacto.html">Contacto</a>
+</nav>
+</header>
+
+<!-- INICIO -->
+<section id="inicio">
+    
+
+    <div class="overlay"></div>
+
+    <div class="contenido-inicio">
+        <h1>Explora los mejores destinos del Ecuador</h1>
+        <p>
+            Vive experiencias únicas en las playas más hermosas del país.
+            Reserva tu viaje ahora y disfruta de naturaleza, cultura y aventura.
+        </p>
+
+        <a href="#viajes" class="btn">Descubrir Destino</a>
+    </div>
+</section>
+
+<!-- VIAJES -->
+<section id="viajes">
+
+    <h2>Destinos Recomendados</h2>
+
+    <div class="contenedor">
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Playa_murcielago.jpg">
+            <h3>Manta</h3>
+            <p>Playa El Murciélago, ideal para relajarse, deportes acuáticos y gastronomía.</p>
+            <div class="precio">$120 por persona</div>
+            <a href="Contacto.html" class="btn-reservar">Reservar</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img.goraymi.com/2018/05/06/cdec2ca5ddfb0839abf131632b48f5b3_xl.jpg">
+            <h3>Puerto López</h3>
+            <p>Malecón Julio Izurieta, naturaleza y avistamiento de ballenas.</p>
+            <div class="precio">$150 por persona</div>
+            <a href="Contacto.html" class="btn-reservar">Reservar</a>
+        </div>
+
+        <div class="card">
+            <img src="https://www.carmaxrentacar.com/guayaquil/wp-content/uploads/2019/03/salinas-malecon.jpg">
+            <h3>Salinas</h3>
+            <p>La capital del sol, perfecta para vacaciones familiares.</p>
+            <div class="precio">$180 por persona</div>
+            <a href="Contacto.html" class="btn-reservar">Reservar</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
